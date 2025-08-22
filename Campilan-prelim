@@ -1,0 +1,7 @@
+
+price = float(input("Enter price of item: "))
+quantity = int(input("Enter quantity: "))
+
+total_amount = price * quantity
+print("Total amount: {:.2f}".format(total_amount))
+
